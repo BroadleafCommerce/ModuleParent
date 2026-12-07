@@ -280,7 +280,7 @@
                         <licenseName>blc_confidential</licenseName>
                         <licenseResolver>${project.baseUri}/licenses</licenseResolver>
                         <!--Updates the end-dates every year. Build normally and verify dates are changes then commit-->
-                        <canUpdateCopyright>true</canUpdateCopyright>
+                        <canUpdateCopyright>false</canUpdateCopyright>
                         <trimHeaderLine>true</trimHeaderLine>
                         <excludes>
                             <exclude>**/*.sql</exclude>
